@@ -1,0 +1,18 @@
+# Docker ignore file
+.git
+.gitignore
+.dockerignore
+*.md
+tests/
+*.log
+*.tmp
+*.swp
+*.swo
+.DS_Store
+.vscode
+.idea
+__pycache__
+*.pyc
+.env
+docker-compose.override.yml
+node_modules
